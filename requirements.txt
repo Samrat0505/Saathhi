@@ -1,0 +1,11 @@
+flask==2.2.5
+python-dotenv==1.0.0
+pdfplumber==0.7.6
+scikit-learn>=1.5.0
+numpy==1.25.0
+
+# Optional NLP (uncomment to use)
+# spacy==3.6.0
+# en-core-web-sm (install via: python -m spacy download en_core_web_sm)
+# Optional OpenAI
+# openai==1.0.0
